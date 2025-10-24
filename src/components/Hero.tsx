@@ -76,7 +76,7 @@ export function Hero() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 max-w-4xl mx-auto">
           <div className="bg-gradient-to-br from-red-600/20 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-lg p-6">
-            <div className="text-3xl md:text-4xl text-yellow-400 mb-2">60M</div>
+            <div className="text-3xl md:text-4xl text-yellow-400 mb-2">80M</div>
             <div className="text-white">Total Tokens</div>
           </div>
           <div className="bg-gradient-to-br from-green-600/20 to-green-800/20 backdrop-blur-sm border border-green-500/30 rounded-lg p-6">

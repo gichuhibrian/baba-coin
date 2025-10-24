@@ -16,7 +16,7 @@ export function Tokenomics() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           <div className="bg-gradient-to-br from-yellow-600/20 to-yellow-800/20 backdrop-blur-sm border border-yellow-500/30 rounded-xl p-8 text-center">
             <Coins className="w-12 h-12 text-yellow-400 mx-auto mb-4" />
-            <div className="text-4xl text-yellow-400 mb-2">60M</div>
+            <div className="text-4xl text-yellow-400 mb-2">80M</div>
             <div className="text-white mb-2">Total Supply</div>
             <div className="text-sm text-gray-400">Fixed supply - No more minting</div>
           </div>

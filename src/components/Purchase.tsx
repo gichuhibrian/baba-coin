@@ -179,7 +179,7 @@ export function Purchase() {
                   </div>
                 </div>
                 <p className="text-sm text-gray-400">
-                  Don't miss out! Only 60 million tokens will ever be minted.
+                  Don't miss out! Only 80 million tokens will ever be minted.
                 </p>
               </div>
             </div>
