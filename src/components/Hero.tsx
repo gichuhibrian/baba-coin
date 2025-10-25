@@ -1,6 +1,7 @@
 import { RotatingCoin } from './RotatingCoin';
 import { Star } from 'lucide-react';
 import railaPortrait from 'figma:asset/682754097ea616010a161be1c30c59f9235020d9.png';
+import babaPdf from './../assets/baba-coin.pdf';
 
 export function Hero() {
   const nicknames = ['TINGA', 'JAKOM', 'NYUNDO', 'RAO'];
@@ -97,7 +98,8 @@ export function Hero() {
             Buy Baba Coin
           </a>
           <a
-            href="#about"
+            target="_blank"
+            href={babaPdf}
             className="px-8 py-4 bg-white/10 backdrop-blur-sm text-white border border-white/30 rounded-full hover:bg-white/20 transition-colors"
           >
             Read More Documentation
